@@ -1,0 +1,3 @@
+Extraction used the page's inline <script> data in page.html.
+The chart stores each point as {label, bucket, image}; the revenue value is bucket * 5000 (confirmed by the canvas y-position formula y = 310 - bucket*13 and the visible 25k grid spacing).
+No pixel estimation was needed.
