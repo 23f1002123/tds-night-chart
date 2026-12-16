@@ -1,3 +1,4 @@
-Extraction used the page's inline <script> data in page.html.
-The chart stores each point as {label, bucket, image}; the revenue value is bucket * 5000 (confirmed by the canvas y-position formula y = 310 - bucket*13 and the visible 25k grid spacing).
-No pixel estimation was needed.
+Repro steps for the chart page opened from GA6:
+1) Open the chart page and inspect page.html/probe.json. The inline module contains the data array with labels D01-D12 and base64 PNG images for exact values.
+2) Click each D01-D12 date button to trigger the tooltip image for that point.
+3) Read the digits shown in the tooltip image; those are the exact revenue values.

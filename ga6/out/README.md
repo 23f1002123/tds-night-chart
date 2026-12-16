@@ -1,3 +1,3 @@
-This contains the GA6 chart page opened from GA6.
-I extracted the exact values directly from the inline script in page.html, where each point's revenue is encoded as a bucket value.
-The final report maps every date code D01-D12 to its integer revenue in dollars.
+This submission contains the exact daily revenue values for the chart page opened from GA6.
+The assignment ID and all date codes D01-D12 were taken from the page HTML.
+Exact values were extracted from the page’s tooltip images shown after selecting each date button.
