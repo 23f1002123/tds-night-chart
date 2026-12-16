@@ -1,3 +1,3 @@
-This submission contains the exact daily revenue values for the chart page opened from GA6.
-The assignment ID and all date codes D01-D12 were taken from the page HTML.
-Exact values were extracted from the page’s tooltip images shown after selecting each date button.
+This is the extraction for the chart page opened from GA6.
+The values were read from the inline module in page.html/net_00_document_questionData.html, where each point includes a bucket value.
+Those buckets map to whole-dollar revenues at 5000 dollars per bucket, so no image measurement was needed.

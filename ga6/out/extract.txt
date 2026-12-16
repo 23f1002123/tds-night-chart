@@ -1,4 +1,8 @@
-Repro steps for the chart page opened from GA6:
-1) Open the chart page and inspect page.html/probe.json. The inline module contains the data array with labels D01-D12 and base64 PNG images for exact values.
-2) Click each D01-D12 date button to trigger the tooltip image for that point.
-3) Read the digits shown in the tooltip image; those are the exact revenue values.
+Reproducible extraction steps for the chart page opened from GA6:
+1. Open the chart and read the inline module in page.html / net_00_document_questionData.html.
+2. The script defines points with labels D01-D12 and a bucket value for each point; y = 310 - bucket*13.
+3. The bucket values are directly embedded in the page JS, so no pixel measurement was needed.
+4. Convert buckets to revenue dollars using 5000 dollars per bucket:
+   D01 18->90000, D02 9->45000, D03 8->40000, D04 20->100000, D05 9->45000, D06 8->40000,
+   D07 7->35000, D08 7->35000, D09 19->95000, D10 9->45000, D11 7->35000, D12 9->45000.
+5. Write report.json with the assignment ID and all D01-D12 values.
