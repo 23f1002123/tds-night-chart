@@ -1,3 +1,3 @@
 This is the extraction for the chart page opened from GA6.
-The values were read from the inline module in page.html/net_00_document_questionData.html, where each point includes a bucket value.
-Those buckets map to whole-dollar revenues at 5000 dollars per bucket, so no image measurement was needed.
+The revenue values were taken from the inline module data and then verified by decoding the tooltip images embedded as base64 PNGs.
+All date codes D01-D12 are included in report.json.
