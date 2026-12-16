@@ -1,0 +1,12 @@
+Agent instructions to reproduce report.json:
+
+Goal: extract exact whole-dollar revenue for every date code from the GA6 chart page, without a CSV.
+
+1. Open the chart URL (provided by the GA6 question; it is signed, so keep it out of any file) in a browser, using Playwright or similar.
+2. Read the assignment ID printed under the title ("Assignment ID: ...").
+3. The axis labels (25k, 50k, 75k, 100k) are rounded estimates. Do not use them.
+4. For each date button D01 to D12: click it, and read the exact USD value shown next to "Dxx . USD". It is drawn as an image of digits, so decode it carefully, or read the point data embedded in the page's inline script and the tooltip images.
+5. Cross-check each value against the chart shape (peaks at D04, D09, D01) and fix easily confused digits (0/6, 3/8, 1/7). Example: D03 was first read as 41699 and corrected to 41099.
+6. Write report.json as {"assignment":"<ID>","values":{"D01":<int>,...,"D12":<int>}} with whole-dollar integers, no $ or commas.
+7. Commit report.json, README.md and extract.txt, push to a public repo, and submit the permalink to report.json at the 40-character commit SHA.
+Never write signed links, tokens or emails into any file.
