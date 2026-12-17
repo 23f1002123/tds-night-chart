@@ -1,3 +1,3 @@
-This is the extracted data for the chart page opened from GA6.
-The values were read directly from the inline script in page.html, using the points array.
-Each bucket value maps to a whole-dollar revenue figure for D01-D12.
+This submission is for the chart page opened from GA6.
+The chart data were embedded in the page’s inline script, with exact values shown as digit images in the tooltip for each date button.
+I extracted D01-D12 from Week 1 and Week 2 and wrote the exact whole-dollar values in report.json.

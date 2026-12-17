@@ -1,7 +1,4 @@
-Repro steps:
-1) Open the chart page and inspect page.html.
-2) Parse the inline module script to extract the points array.
-3) Read each point's bucket value and map it to dollars using the chart's y-scale (bucket values are in tens of thousands).
-4) Report D01-D12 exactly as integers in report.json.
-
-Source of truth: inline script in page.html (points array with label and bucket).
+1) Opened the chart page from GA6 and inspected the inline module in page.html.
+2) The page stores all values in a points array with labels D01-D12 and each exact revenue encoded as a base64 PNG image in the `image` field.
+3) Switched Week 1/Week 2 and clicked each date button to show the tooltip image, then decoded/OCR-read the digits from the tooltip image for exact values.
+4) Cross-checked the extracted values against the bar positions only as a sanity check; the PNG digits were the source of truth.
