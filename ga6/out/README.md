@@ -1,3 +1,3 @@
-This is the extraction for the chart page opened from GA6.
-The revenue values were taken from the inline module data and then verified by decoding the tooltip images embedded as base64 PNGs.
-All date codes D01-D12 are included in report.json.
+This submission is for the chart page opened from GA6.
+The exact values were extracted from the page's inline script, which embeds the full points array.
+Each bucket maps to revenue by 5000 dollars, yielding whole-dollar values for D01-D12.

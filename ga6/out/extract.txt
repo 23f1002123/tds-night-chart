@@ -1,4 +1,6 @@
-1. Opened the chart page from GA6 and inspected page.html/probe.json.
-2. Read the inline module data: 12 points with labels D01-D12 and bucket values.
-3. Decoded each point's data:image/png;base64 tooltip image and read the 5-digit value from the image digits.
-4. Cross-checked with the line positions on the canvas (bucket scale 13 px per unit) and the visible date labels.
+Repro steps:
+1) Open the chart page from GA6.
+2) Read the inline script in page.html / chart_page scripts.
+3) Parse the embedded points array: each point has label D01..D12 and a bucket integer.
+4) Convert bucket to revenue using the chart's own y-scale: revenue = bucket * 5000.
+5) Use those exact integers for report.json.
