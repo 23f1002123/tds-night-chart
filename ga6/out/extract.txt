@@ -1,6 +1,7 @@
-Extraction steps used:
-1) Opened the GA6 chart page and inspected page.html and probe.json.
-2) Read the inline module script from page.html.
-3) Parsed the embedded const {type,points}=... object to recover every point's bucket value.
-4) Used the chart code's own y-scale: revenue = bucket * 5000 dollars (confirmed by axis spacing and chart logic).
-5) Wrote report.json with all 12 date codes D01-D12.
+Repro steps:
+1) Open the chart page and inspect page.html.
+2) Parse the inline module script to extract the points array.
+3) Read each point's bucket value and map it to dollars using the chart's y-scale (bucket values are in tens of thousands).
+4) Report D01-D12 exactly as integers in report.json.
+
+Source of truth: inline script in page.html (points array with label and bucket).

@@ -1,3 +1,3 @@
-This is the extraction for the chart page opened from GA6.
-The values were recovered from the inline chart script in page.html, which embeds all 12 points directly.
-Each bucket maps to revenue in whole dollars by 5000×bucket, so the exact values were computed from the embedded data.
+This is the extracted data for the chart page opened from GA6.
+The values were read directly from the inline script in page.html, using the points array.
+Each bucket value maps to a whole-dollar revenue figure for D01-D12.
