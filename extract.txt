@@ -11,3 +11,4 @@ Goal: extract exact whole-dollar revenue for every date code from the GA6 chart 
 7. Commit report.json, README.md and extract.txt, push to a public repo, and submit the permalink to report.json at the 40-character commit SHA.
 Never write signed links, tokens or emails into any file.
 updated 18 dec
+at 2345
